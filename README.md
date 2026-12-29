@@ -33,7 +33,7 @@ Sysadmin student from Spain, focused on networking, Linux and security.
 
 ## `ls ~/sistemas-linux`
 
-- **[BashGames](https://github.com/davidzabalaasir-create/David)**: aprende Linux jugando en una terminal de verdad
+- **[BashGames](https://github.com/davidzabalaasir-create/bashgames)**: aprende Linux jugando en una terminal de verdad
 - **[Sysadmin Cheatsheet](https://github.com/davidzabalaasir-create/sysadmin-cheatsheet)**: comandos para sistemas y redes · [web](https://davidzabalaasir-create.github.io/sysadmin-cheatsheet/)
 - **[Manual de servidores Linux](https://github.com/davidzabalaasir-create/manual-servidores-linux)**: un servidor completo desde cero · [web](https://davidzabalaasir-create.github.io/manual-servidores-linux/)
 
